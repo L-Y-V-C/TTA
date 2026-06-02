@@ -5,7 +5,6 @@ Trending Topic Analyzer
 ## Descripción del Proyecto
 
 Sistema de análisis en tiempo real de trending topics utilizando algoritmo de stemming de Lovins y R*-tree espacial para indexación temporal-frecuencial, y hash tables personalizadas. El sistema procesa noticias, extrae palabras clave mediante stemming, las indexa en un R*-tree 2D (tiempo × frecuencia), y genera word clouds dinámicos en Python.
-Dependencias
 
 ## Librerías de python necesarias:
 
